@@ -1,0 +1,273 @@
+:root {
+    --rosa: #E8AFCF;
+    --rosa-claro: #F7D6E6;
+    --branco: #FFFFFF;
+    --preto: #111;
+    --cinza: #f5f5f5;
+    --roxo: #2E1A47;
+}
+
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--cinza);
+    color: var(--roxo);
+}
+
+/* MENU */
+.menu {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 40px;
+    background-color: #E8AFCF;
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.1);
+}
+
+.menu h2 {
+    font-size: 22px;
+}
+
+.menu ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.menu a {
+    text-decoration: none;
+    color: var(--roxo);
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    color: var(--rosa);
+}
+
+/* SEÇÕES (CARDS GRANDES) */
+.section {
+    background-color: var(--rosa-claro);
+    margin: 40px auto;
+    padding: 40px;
+    border-radius: 20px;
+    max-width: 1000px;
+
+    box-shadow: 0px 10px 30px rgba(0,0,0,0.15);
+}
+
+/* TITULOS */
+h1 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+h2 {
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+/* TEXTO */
+p {
+    line-height: 1.6;
+}
+
+/* CONTAINER FLEX */
+.container {
+
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+    
+    
+
+/* FOTO PERFIL */
+.foto {
+    width: 220px;
+    border-radius: 20px;
+}
+
+/* PROJETOS */
+.projetos {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+/* CARD GRANDE (CAPA) */
+.card-grande {
+    position: relative;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.card-grande img {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+}
+
+/* TEXTO SOBRE IMAGEM */
+.overlay {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    padding: 20px;
+
+    background: linear-gradient(to top, rgba(0,0,0,0.6), transparent);
+    color: white;
+}
+
+/* DESCRIÇÃO */
+.descricao {
+    margin-top: 15px;
+}
+
+/* GALERIA */
+.galeria {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+/* IMAGENS */
+.galeria img {
+    width: 350px;
+    height: 210px;
+    object-fit: cover;
+    border-radius: 10px;
+
+    transition: 0.3s;
+}
+
+.galeria img:hover {
+    transform: scale(1.05);
+}
+
+/* CARDS (tipo serviços / infos) */
+.card {
+    background-color: var(--branco);
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.1);
+    flex: 1;
+    min-width: 200px;
+}
+
+/* GRID (tipo "my work") */
+.grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.grid img {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* FORM */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+input, textarea {
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    background-color: var(--branco);
+}
+
+/* BOTÃO */
+button {
+    padding: 12px;
+    border: none;
+    background-color: var(--roxo);
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: var(--rosa);
+}
+
+/* MENSAGEM */
+.mensagem-enviada {
+    display: none;
+    background-color: #d4edda;
+    color: #155724;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+/* RODAPÉ */
+footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+.grid-fotos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+}
+
+/* IMAGENS */
+.grid-fotos img {
+    object-fit: cover;
+    border-radius: 10px;
+    
+    height: 400px;
+    transition: 0.3s;
+}
+
+/* HOVER */
+.grid-fotos img:hover {
+    transform: scale(1.05);
+}
+
+.redes {
+    display: flex;
+    gap: 20px;
+    margin: 20px 0;
+    flex-wrap: wrap;
+}
+
+/* CARD */
+.rede {
+    background-color: white;
+    padding: 15px;
+    border-radius: 15px;
+    width: 140px;
+
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.1);
+}
+
+/* TITULO */
+.rede h4 {
+    color: #2E1A47;
+    margin-bottom: 5px;
+}
+
+/* TEXTO */
+.rede p {
+    color: #555;
+}
